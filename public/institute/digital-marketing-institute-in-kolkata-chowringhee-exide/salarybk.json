@@ -1,0 +1,122 @@
+{
+  "city": "Kolkata",
+  "currency": "₹",
+  "defaultRole": "dme",
+  "defaultSkills": [
+    "seo",
+    "meta",
+    "smm",
+    "ai"
+  ],
+  "roles": {
+    "dme": {
+      "name": "Digital Marketing Executive",
+      "base": [
+        10000,
+        15000
+      ]
+    },
+    "seo": {
+      "name": "SEO Executive",
+      "base": [
+        10000,
+        14000
+      ]
+    },
+    "perf": {
+      "name": "Performance Marketing Executive",
+      "base": [
+        12000,
+        17000
+      ]
+    },
+    "ppc": {
+      "name": "PPC Specialist",
+      "base": [
+        12000,
+        17000
+      ]
+    },
+    "smm": {
+      "name": "Social Media Executive",
+      "base": [
+        10000,
+        14000
+      ]
+    },
+    "content": {
+      "name": "Content Marketing Executive",
+      "base": [
+        10000,
+        14000
+      ]
+    }
+  },
+  "expBands": [
+    {
+      "l": "0",
+      "m": 1
+    },
+    {
+      "l": "0-1",
+      "m": 1.15
+    },
+    {
+      "l": "1-2",
+      "m": 1.35
+    },
+    {
+      "l": "2-3",
+      "m": 1.6
+    },
+    {
+      "l": "3-5",
+      "m": 2
+    },
+    {
+      "l": "5-8",
+      "m": 2.6
+    },
+    {
+      "l": "8-12",
+      "m": 3.3
+    },
+    {
+      "l": "12+",
+      "m": 4.2
+    }
+  ],
+  "companyMultipliers": {
+    "all": 1,
+    "startup": 0.95,
+    "agency": 1.05,
+    "mnc": 1.2
+  },
+  "jobTypeMultipliers": {
+    "ft": 1,
+    "intern": 1,
+    "free": 1
+  },
+  "skillWeights": {
+    "seo": 0.015,
+    "gads": 0.025,
+    "meta": 0.02,
+    "smm": 0.015,
+    "ga4": 0.015,
+    "content": 0.01,
+    "email": 0.01,
+    "ecom": 0.02,
+    "analytics": 0.02,
+    "ai": 0.03,
+    "prompt": 0.02,
+    "auto": 0.025,
+    "comm": 0.02,
+    "client": 0.025,
+    "strategy": 0.02,
+    "reporting": 0.015
+  },
+  "internBase": [
+    8000,
+    10000
+  ]
+}

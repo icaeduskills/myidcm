@@ -1,0 +1,14 @@
+User-agent: *
+Disallow: /?
+Disallow: /blog/*?
+Disallow: /blog/*?trk
+Disallow: /blog/wp-admin/
+Disallow: /blogs/page/
+Disallow: /blog/category/*/page/
+Disallow: /blog/author/*/page/
+Disallow: /thank-you
+Disallow: /cities_type/
+Disallow: /*?utm_campaign=
+Disallow: /*/*?utm_campaign=
+Allow: /sitemap-index.xml
+Allow: /blog/post-sitemap.xml

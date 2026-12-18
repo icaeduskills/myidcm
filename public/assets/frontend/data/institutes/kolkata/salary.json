@@ -1,0 +1,287 @@
+{
+  "city": "Kolkata",
+  "currency": "₹",
+  "metaNote": "Estimates based on Kolkata job market data",
+  "defaultRole": "dme",
+  "defaultJobType": "ft",
+  "defaultExperience": "0",
+  "defaultCompanyType": "all",
+  "defaultSkills": [
+    "seo",
+    "meta",
+    "smm",
+    "ai"
+  ],
+  "labels": {
+    "role": "Job role",
+    "jobType": "Job type",
+    "experience": "Experience",
+    "company": "Company type",
+    "skills": "Your skills (tap to toggle)",
+    "reset": "Reset to defaults"
+  },
+  "roles": {
+    "dme": {
+      "name": "Digital Marketing Executive",
+      "base": [
+        10000,
+        15000
+      ]
+    },
+    "seo": {
+      "name": "SEO Executive",
+      "base": [
+        10000,
+        14000
+      ]
+    },
+    "perf": {
+      "name": "Performance Marketing Executive",
+      "base": [
+        12000,
+        17000
+      ]
+    },
+    "ppc": {
+      "name": "PPC Specialist",
+      "base": [
+        12000,
+        17000
+      ]
+    },
+    "smm": {
+      "name": "Social Media Executive",
+      "base": [
+        10000,
+        14000
+      ]
+    },
+    "content": {
+      "name": "Content Marketing Executive",
+      "base": [
+        10000,
+        14000
+      ]
+    }
+  },
+  "jobTypes": [
+    {
+      "value": "ft",
+      "label": "Full-time",
+      "multiplier": 1
+    },
+    {
+      "value": "intern",
+      "label": "Internship",
+      "multiplier": 1
+    },
+    {
+      "value": "free",
+      "label": "Freelance",
+      "multiplier": 1
+    }
+  ],
+  "jobTypeMultipliers": {
+    "ft": 1,
+    "intern": 1,
+    "free": 1
+  },
+  "expBands": [
+    {
+      "value": "0",
+      "label": "Fresher / 0 years",
+      "l": "0",
+      "m": 1
+    },
+    {
+      "value": "1",
+      "label": "0 to 1 year",
+      "l": "0-1",
+      "m": 1.15
+    },
+    {
+      "value": "2",
+      "label": "1 to 2 years",
+      "l": "1-2",
+      "m": 1.35
+    },
+    {
+      "value": "3",
+      "label": "2 to 3 years",
+      "l": "2-3",
+      "m": 1.6
+    },
+    {
+      "value": "4",
+      "label": "3 to 5 years",
+      "l": "3-5",
+      "m": 2
+    },
+    {
+      "value": "5",
+      "label": "5 to 8 years",
+      "l": "5-8",
+      "m": 2.6
+    },
+    {
+      "value": "6",
+      "label": "8 to 12 years",
+      "l": "8-12",
+      "m": 3.3
+    },
+    {
+      "value": "7",
+      "label": "12+ years",
+      "l": "12+",
+      "m": 4.2
+    }
+  ],
+  "companyTypes": [
+    {
+      "value": "all",
+      "label": "All Companies",
+      "multiplier": 1
+    },
+    {
+      "value": "startup",
+      "label": "Startup",
+      "multiplier": 0.95
+    },
+    {
+      "value": "agency",
+      "label": "Agency",
+      "multiplier": 1.05
+    },
+    {
+      "value": "mnc",
+      "label": "MNC / Large Enterprise",
+      "multiplier": 1.2
+    }
+  ],
+  "companyMultipliers": {
+    "all": 1,
+    "startup": 0.95,
+    "agency": 1.05,
+    "mnc": 1.2
+  },
+  "skills": [
+    {
+      "id": "seo",
+      "name": "SEO",
+      "weight": 0.015,
+      "default": true
+    },
+    {
+      "id": "gads",
+      "name": "Google Ads",
+      "weight": 0.025,
+      "default": false
+    },
+    {
+      "id": "meta",
+      "name": "Meta Ads",
+      "weight": 0.02,
+      "default": true
+    },
+    {
+      "id": "smm",
+      "name": "Social Media",
+      "weight": 0.015,
+      "default": true
+    },
+    {
+      "id": "ga4",
+      "name": "GA4",
+      "weight": 0.015,
+      "default": false
+    },
+    {
+      "id": "content",
+      "name": "Content",
+      "weight": 0.01,
+      "default": false
+    },
+    {
+      "id": "email",
+      "name": "Email",
+      "weight": 0.01,
+      "default": false
+    },
+    {
+      "id": "ecom",
+      "name": "E-commerce",
+      "weight": 0.02,
+      "default": false
+    },
+    {
+      "id": "analytics",
+      "name": "Data Analytics",
+      "weight": 0.02,
+      "default": false
+    },
+    {
+      "id": "ai",
+      "name": "AI Tools",
+      "weight": 0.03,
+      "default": true
+    },
+    {
+      "id": "prompt",
+      "name": "Prompt Engineering",
+      "weight": 0.02,
+      "default": false
+    },
+    {
+      "id": "auto",
+      "name": "Automation",
+      "weight": 0.025,
+      "default": false
+    },
+    {
+      "id": "comm",
+      "name": "Communication",
+      "weight": 0.02,
+      "default": false
+    },
+    {
+      "id": "client",
+      "name": "Client Management",
+      "weight": 0.025,
+      "default": false
+    },
+    {
+      "id": "strategy",
+      "name": "Strategy",
+      "weight": 0.02,
+      "default": false
+    },
+    {
+      "id": "reporting",
+      "name": "Reporting",
+      "weight": 0.015,
+      "default": false
+    }
+  ],
+  "skillWeights": {
+    "seo": 0.015,
+    "gads": 0.025,
+    "meta": 0.02,
+    "smm": 0.015,
+    "ga4": 0.015,
+    "content": 0.01,
+    "email": 0.01,
+    "ecom": 0.02,
+    "analytics": 0.02,
+    "ai": 0.03,
+    "prompt": 0.02,
+    "auto": 0.025,
+    "comm": 0.02,
+    "client": 0.025,
+    "strategy": 0.02,
+    "reporting": 0.015
+  },
+  "internBase": [
+    8000,
+    10000
+  ]
+}

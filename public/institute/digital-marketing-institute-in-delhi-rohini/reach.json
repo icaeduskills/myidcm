@@ -1,0 +1,290 @@
+{
+  "instituteName": "IDCM Delhi Rohini",
+  "city": "Delhi",
+  "destination": "Sixth Floor, Kings Mall, Sector 10, Rohini, near Rohini West Metro Station, Delhi 110085",
+  "defaultOrigin": "pitampura",
+  "origins": {
+    "pitampura": {
+      "name": "Pitampura",
+      "q": "Pitampura, Delhi",
+      "dist": "approx 3.5 km",
+      "modes": [
+        {
+          "m": "Metro (Direct)",
+          "t": "10 to 20 min",
+          "d": "Board the Red Line at Pitampura towards Rithala and ride 2 stops via Rohini East straight to Rohini West. Exit towards Unity Mall & Kings Mall for the Sixth Floor, Sector 10."
+        },
+        {
+          "m": "Cab / Auto",
+          "t": "15 to 25 min",
+          "d": "Direct drive via Madhuban Chowk and Deepali Chowk along the Outer Ring Road to Rohini West and Kings Mall, Sector 10."
+        },
+        {
+          "m": "Bus / Auto",
+          "t": "20 to 35 min",
+          "d": "Take any Rohini bound bus or shared auto along the Outer Ring Road towards Rohini West Metro and Kings Mall, Sector 10."
+        }
+      ]
+    },
+    "rohiniEast": {
+      "name": "Rohini East",
+      "q": "Rohini East, Delhi",
+      "dist": "approx 1.5 km",
+      "modes": [
+        {
+          "m": "Metro (1 Stop)",
+          "t": "5 to 8 min",
+          "d": "Board the Red Line at Rohini East towards Rithala and ride 1 stop to Rohini West. Exit towards Unity Mall, a 5 min walk to Kings Mall, Sector 10."
+        },
+        {
+          "m": "Auto / Cab",
+          "t": "8 to 15 min",
+          "d": "Direct drive along Bhagwan Mahavir Marg and the Rohini sector roads straight to Rohini West and Kings Mall, Sector 10."
+        },
+        {
+          "m": "Bus / Walk",
+          "t": "10 to 20 min",
+          "d": "Take a sector bus or shared auto along Bhagwan Mahavir Marg towards Rohini West, or walk across from the eastern sectors."
+        }
+      ]
+    },
+    "rithala": {
+      "name": "Rithala",
+      "q": "Rithala, Delhi",
+      "dist": "approx 2 km",
+      "modes": [
+        {
+          "m": "Metro (1 Stop)",
+          "t": "5 to 8 min",
+          "d": "Board the Red Line at Rithala towards Shaheed Sthal (New Bus Adda) and ride 1 stop to Rohini West. Exit towards Unity Mall & Kings Mall, Sector 10."
+        },
+        {
+          "m": "Cab / Auto",
+          "t": "10 to 18 min",
+          "d": "Direct drive via Bhagwan Mahavir Marg from the Rithala and Sector 3 to 5 side to Rohini West and Kings Mall, Sector 10."
+        }
+      ]
+    },
+    "prashantVihar": {
+      "name": "Prashant Vihar",
+      "q": "Prashant Vihar, Delhi",
+      "dist": "approx 3 km",
+      "modes": [
+        {
+          "m": "Metro",
+          "t": "15 to 25 min",
+          "d": "Auto or e-rickshaw to Rohini East Metro, then the Red Line 1 stop towards Rithala to Rohini West for Kings Mall, Sector 10."
+        },
+        {
+          "m": "Cab / Auto",
+          "t": "12 to 22 min",
+          "d": "Direct drive via Deepali Chowk and the Rohini sector roads to Rohini West and Kings Mall, Sector 10."
+        }
+      ]
+    },
+    "budhVihar": {
+      "name": "Budh Vihar",
+      "q": "Budh Vihar, Delhi",
+      "dist": "approx 5 km",
+      "modes": [
+        {
+          "m": "Metro",
+          "t": "25 to 40 min",
+          "d": "Auto to Rithala Metro, then the Red Line 1 stop towards Shaheed Sthal to Rohini West for Kings Mall, Sector 10."
+        },
+        {
+          "m": "Cab / Auto",
+          "t": "20 to 35 min",
+          "d": "Direct drive via Budh Vihar Road and Mangolpuri towards Rohini West and Kings Mall, Sector 10."
+        }
+      ]
+    },
+    "kohatEnclave": {
+      "name": "Kohat Enclave",
+      "q": "Kohat Enclave, Delhi",
+      "dist": "approx 5 km",
+      "modes": [
+        {
+          "m": "Metro (Direct)",
+          "t": "12 to 20 min",
+          "d": "Board the Red Line at Kohat Enclave towards Rithala and ride 3 stops via Pitampura & Rohini East to Rohini West. Exit for Kings Mall, Sector 10."
+        },
+        {
+          "m": "Cab / Auto",
+          "t": "15 to 28 min",
+          "d": "Direct drive along the Outer Ring Road via Madhuban Chowk and Deepali Chowk to Rohini West and Kings Mall, Sector 10."
+        }
+      ]
+    },
+    "netajiSubhashPlace": {
+      "name": "Netaji Subhash Place",
+      "q": "Netaji Subhash Place, Delhi",
+      "dist": "approx 6.5 km",
+      "modes": [
+        {
+          "m": "Metro (Direct)",
+          "t": "15 to 25 min",
+          "d": "Board the Red Line at Netaji Subhash Place towards Rithala and ride 4 stops via Kohat Enclave, Pitampura & Rohini East to Rohini West for Kings Mall, Sector 10."
+        },
+        {
+          "m": "Cab / Auto",
+          "t": "18 to 32 min",
+          "d": "Direct drive along the Outer Ring Road via Madhuban Chowk to Rohini West and Kings Mall, Sector 10."
+        }
+      ]
+    },
+    "shalimarBagh": {
+      "name": "Shalimar Bagh",
+      "q": "Shalimar Bagh, Delhi",
+      "dist": "approx 6 km",
+      "modes": [
+        {
+          "m": "Metro",
+          "t": "25 to 40 min",
+          "d": "Board the Pink Line at Shalimar Bagh to Netaji Subhash Place, change to the Red Line towards Rithala and ride to Rohini West for Kings Mall, Sector 10."
+        },
+        {
+          "m": "Cab / Auto",
+          "t": "20 to 35 min",
+          "d": "Direct drive via the Outer Ring Road and Madhuban Chowk to Rohini West and Kings Mall, Sector 10."
+        }
+      ]
+    },
+    "ashokVihar": {
+      "name": "Ashok Vihar",
+      "q": "Ashok Vihar, Delhi",
+      "dist": "approx 7 km",
+      "modes": [
+        {
+          "m": "Metro",
+          "t": "25 to 40 min",
+          "d": "Auto to Netaji Subhash Place or Keshav Puram Metro, then the Red Line towards Rithala to Rohini West for Kings Mall, Sector 10."
+        },
+        {
+          "m": "Cab / Auto",
+          "t": "22 to 38 min",
+          "d": "Direct drive via the Outer Ring Road and Madhuban Chowk towards Rohini West and Kings Mall, Sector 10."
+        }
+      ]
+    },
+    "azadpur": {
+      "name": "Azadpur",
+      "q": "Azadpur, Delhi",
+      "dist": "approx 7.5 km",
+      "modes": [
+        {
+          "m": "Metro",
+          "t": "30 to 45 min",
+          "d": "Board the Pink Line at Azadpur to Netaji Subhash Place via Shalimar Bagh, change to the Red Line towards Rithala to Rohini West for Kings Mall, Sector 10."
+        },
+        {
+          "m": "Cab / Bus",
+          "t": "25 to 40 min",
+          "d": "Direct drive via the Outer Ring Road through Shalimar Bagh and Madhuban Chowk to Rohini West and Kings Mall, Sector 10."
+        }
+      ]
+    },
+    "jahangirpuri": {
+      "name": "Jahangirpuri",
+      "q": "Jahangirpuri, Delhi",
+      "dist": "approx 8 km",
+      "modes": [
+        {
+          "m": "Metro",
+          "t": "40 to 55 min",
+          "d": "Yellow Line from Jahangirpuri to Azadpur, change to the Pink Line to Netaji Subhash Place, then the Red Line towards Rithala to Rohini West."
+        },
+        {
+          "m": "Cab / Bus",
+          "t": "30 to 45 min",
+          "d": "Direct drive via the Outer Ring Road through Azadpur and Shalimar Bagh to Rohini West and Kings Mall, Sector 10."
+        }
+      ]
+    },
+    "modelTown": {
+      "name": "Model Town",
+      "q": "Model Town, Delhi",
+      "dist": "approx 9 km",
+      "modes": [
+        {
+          "m": "Metro",
+          "t": "40 to 55 min",
+          "d": "Yellow Line from Model Town to Azadpur, change to the Pink Line to Netaji Subhash Place, then the Red Line towards Rithala to Rohini West."
+        },
+        {
+          "m": "Cab / Bus",
+          "t": "30 to 48 min",
+          "d": "Direct drive via the Outer Ring Road through Azadpur and Shalimar Bagh to Rohini West and Kings Mall, Sector 10."
+        }
+      ]
+    },
+    "paschimVihar": {
+      "name": "Paschim Vihar",
+      "q": "Paschim Vihar, Delhi",
+      "dist": "approx 9 km",
+      "modes": [
+        {
+          "m": "Metro",
+          "t": "40 to 55 min",
+          "d": "Green Line from Paschim Vihar to Inderlok, change to the Red Line towards Rithala and ride via Netaji Subhash Place & Pitampura to Rohini West."
+        },
+        {
+          "m": "Cab / Bus",
+          "t": "30 to 50 min",
+          "d": "Direct drive via the Outer Ring Road through Mangolpuri and Madhuban Chowk to Rohini West and Kings Mall, Sector 10."
+        }
+      ]
+    },
+    "punjabiBagh": {
+      "name": "Punjabi Bagh",
+      "q": "Punjabi Bagh, Delhi",
+      "dist": "approx 10 km",
+      "modes": [
+        {
+          "m": "Metro",
+          "t": "35 to 50 min",
+          "d": "Board the Pink Line at Punjabi Bagh West to Netaji Subhash Place, change to the Red Line towards Rithala to Rohini West for Kings Mall, Sector 10."
+        },
+        {
+          "m": "Cab / Bus",
+          "t": "30 to 50 min",
+          "d": "Direct drive via Ring Road and the Outer Ring Road through Madhuban Chowk to Rohini West and Kings Mall, Sector 10."
+        }
+      ]
+    },
+    "nangloi": {
+      "name": "Nangloi",
+      "q": "Nangloi, Delhi",
+      "dist": "approx 12 km",
+      "modes": [
+        {
+          "m": "Metro",
+          "t": "50 to 70 min",
+          "d": "Green Line from Nangloi to Inderlok, change to the Red Line towards Rithala and ride via Netaji Subhash Place & Pitampura to Rohini West."
+        },
+        {
+          "m": "Cab / Bus",
+          "t": "40 to 65 min",
+          "d": "Direct drive via Rohtak Road, Peera Garhi and the Outer Ring Road to Rohini West and Kings Mall, Sector 10."
+        }
+      ]
+    },
+    "kashmereGate": {
+      "name": "Kashmere Gate",
+      "q": "Kashmere Gate, Delhi",
+      "dist": "approx 13 km",
+      "modes": [
+        {
+          "m": "Metro (Direct)",
+          "t": "35 to 50 min",
+          "d": "Board the Red Line at Kashmere Gate towards Rithala and ride direct with no line change, via Netaji Subhash Place & Pitampura, all the way to Rohini West for Kings Mall, Sector 10."
+        },
+        {
+          "m": "Cab",
+          "t": "35 to 60 min",
+          "d": "Drive north via Mall Road, GTB Nagar and the Outer Ring Road through Azadpur and Madhuban Chowk to Rohini West and Kings Mall, Sector 10."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,290 @@
+{
+  "instituteName": "IDCM Kolkata Chowringhee",
+  "city": "Kolkata",
+  "destination": "60B Chowringhee Road, Rabindra Sadan, near Exide More, Kolkata 700020",
+  "defaultOrigin": "sealdah",
+  "origins": {
+    "sealdah": {
+      "name": "Sealdah",
+      "q": "Sealdah Station, Kolkata",
+      "dist": "approx 3.5 km",
+      "modes": [
+        {
+          "m": "Metro",
+          "t": "25 to 35 min",
+          "d": "Board Green Line at Sealdah to Esplanade, change to the Blue Line, and exit at Rabindra Sadan (Exit 1). 2 min walk to Exide More."
+        },
+        {
+          "m": "Cab / Auto",
+          "t": "20 to 30 min",
+          "d": "Direct via AJC Bose Road Flyover or Moulali & Nonapukur straight to Exide More."
+        }
+      ]
+    },
+    "howrah": {
+      "name": "Howrah",
+      "q": "Howrah Station, Kolkata",
+      "dist": "approx 5 km",
+      "modes": [
+        {
+          "m": "Metro",
+          "t": "25 to 35 min",
+          "d": "Howrah Maidan (Green Line) through the underwater tunnel to Esplanade, change to the Blue Line to Rabindra Sadan."
+        },
+        {
+          "m": "Cab / Bus",
+          "t": "25 to 40 min",
+          "d": "Across the river via Vidyasagar Setu (Second Hooghly Bridge) or Howrah Bridge directly onto Chowringhee."
+        }
+      ]
+    },
+    "rashbehari": {
+      "name": "Rash Behari Avenue",
+      "q": "Rash Behari Avenue, Kolkata",
+      "dist": "approx 5 km",
+      "modes": [
+        {
+          "m": "Metro",
+          "t": "15 to 25 min",
+          "d": "Board the Blue Line at Kalighat or Jatin Das Park and travel north straight to Rabindra Sadan."
+        },
+        {
+          "m": "Cab / Bus",
+          "t": "15 to 30 min",
+          "d": "Direct drive north along Ashutosh Mukherjee Road or SP Mukherjee Road to Exide More."
+        }
+      ]
+    },
+    "gardenreach": {
+      "name": "Garden Reach",
+      "q": "Garden Reach, Kolkata",
+      "dist": "approx 9 km",
+      "modes": [
+        {
+          "m": "Cab / Bus",
+          "t": "35 to 55 min",
+          "d": "Drive via Hyde Road, Kidderpore and AJC Bose Road Flyover to Exide More."
+        },
+        {
+          "m": "Bus + Metro",
+          "t": "40 to 60 min",
+          "d": "Bus to Esplanade or Rabindra Sadan intersection, short 3 min walk to 60B Chowringhee."
+        }
+      ]
+    },
+    "jadavpur": {
+      "name": "Jadavpur",
+      "q": "Jadavpur, Kolkata",
+      "dist": "approx 9 km",
+      "modes": [
+        {
+          "m": "Train + Metro",
+          "t": "30 to 50 min",
+          "d": "Local train or auto to Ballygunge, connect to Rabindra Sarobar / Kalighat Metro, ride north to Rabindra Sadan."
+        },
+        {
+          "m": "Cab / Bus",
+          "t": "30 to 50 min",
+          "d": "Travel via Gariahat and AJC Bose Road directly to Exide More."
+        }
+      ]
+    },
+    "bidhannagar": {
+      "name": "Bidhannagar",
+      "q": "Bidhannagar, Kolkata",
+      "dist": "approx 8 km",
+      "modes": [
+        {
+          "m": "Metro",
+          "t": "35 to 50 min",
+          "d": "Green Line from Salt Lake / Karunamoyee to Esplanade, switch to Blue Line to Rabindra Sadan."
+        },
+        {
+          "m": "Cab / Bus",
+          "t": "25 to 45 min",
+          "d": "Via EM Bypass or Ultadanga & Maa Flyover to Park Circus & AJC Bose Road."
+        }
+      ]
+    },
+    "dhakuria": {
+      "name": "Dhakuria",
+      "q": "Dhakuria, Kolkata",
+      "dist": "approx 8 km",
+      "modes": [
+        {
+          "m": "Train + Metro",
+          "t": "30 to 50 min",
+          "d": "Local train from Dhakuria to Sealdah or metro from Rabindra Sarobar to Rabindra Sadan."
+        },
+        {
+          "m": "Cab / Bus",
+          "t": "25 to 45 min",
+          "d": "Drive via Southern Avenue, Gariahat, and AJC Bose Road."
+        }
+      ]
+    },
+    "baguiati": {
+      "name": "Baguiati",
+      "q": "Baguiati, Kolkata",
+      "dist": "approx 12 km",
+      "modes": [
+        {
+          "m": "Cab / Bus",
+          "t": "40 to 60 min",
+          "d": "Via VIP Road, Ultadanga flyover, and central arterial road to Chowringhee."
+        },
+        {
+          "m": "Bus + Metro",
+          "t": "45 to 70 min",
+          "d": "Bus to Dum Dum Metro, board Blue Line directly to Rabindra Sadan with no transfers."
+        }
+      ]
+    },
+    "sodepur": {
+      "name": "Sodepur",
+      "q": "Sodepur, Kolkata",
+      "dist": "approx 18 km",
+      "modes": [
+        {
+          "m": "Train + Metro",
+          "t": "55 to 80 min",
+          "d": "Local train (Sealdah Main) to Dum Dum or Sealdah, then Blue Line Metro to Rabindra Sadan."
+        },
+        {
+          "m": "Cab",
+          "t": "50 to 80 min",
+          "d": "Drive south via BT Road and Central Avenue to Chowringhee."
+        }
+      ]
+    },
+    "behala": {
+      "name": "Behala",
+      "q": "Behala, Kolkata",
+      "dist": "approx 11 km",
+      "modes": [
+        {
+          "m": "Cab / Bus",
+          "t": "40 to 60 min",
+          "d": "Direct through Diamond Harbour Road, Taratala, and AJC Bose Road to Exide More."
+        },
+        {
+          "m": "Metro",
+          "t": "45 to 65 min",
+          "d": "Purple Line towards Majerhat, connect to Blue Line towards Rabindra Sadan."
+        }
+      ]
+    },
+    "dumdum": {
+      "name": "Dum Dum",
+      "q": "Dum Dum, Kolkata",
+      "dist": "approx 10 km",
+      "modes": [
+        {
+          "m": "Metro (Direct)",
+          "t": "30 to 40 min",
+          "d": "Board the Blue Line at Dum Dum Metro station and ride straight to Rabindra Sadan. No line transfer needed!"
+        },
+        {
+          "m": "Cab",
+          "t": "35 to 55 min",
+          "d": "Drive via Jessore Road, Shyam Bazar, and Central Avenue to Chowringhee."
+        }
+      ]
+    },
+    "barrackpore": {
+      "name": "Barrackpore",
+      "q": "Barrackpore, Kolkata",
+      "dist": "approx 25 km",
+      "modes": [
+        {
+          "m": "Train + Metro",
+          "t": "70 to 100 min",
+          "d": "Local train from Barrackpore to Dum Dum Junction, switch to Dum Dum Metro straight to Rabindra Sadan."
+        },
+        {
+          "m": "Cab",
+          "t": "70 to 110 min",
+          "d": "Drive via Kalyani Expressway / BT Road south into central Kolkata."
+        }
+      ]
+    },
+    "garia": {
+      "name": "Garia",
+      "q": "Garia, Kolkata",
+      "dist": "approx 13 km",
+      "modes": [
+        {
+          "m": "Metro (Direct)",
+          "t": "35 to 45 min",
+          "d": "Board Blue Line at Kavi Subhash (New Garia) or Garia Bazar, ride northbound directly to Rabindra Sadan."
+        },
+        {
+          "m": "Cab",
+          "t": "40 to 60 min",
+          "d": "Drive along EM Bypass, take Maa Flyover / Park Circus to AJC Bose Road."
+        }
+      ]
+    },
+    "taratala": {
+      "name": "Taratala",
+      "q": "Taratala, Kolkata",
+      "dist": "approx 8 km",
+      "modes": [
+        {
+          "m": "Metro / Bus",
+          "t": "30 to 50 min",
+          "d": "Purple Line / local bus to Alipore or Rabindra Sadan via AJC Bose Road."
+        },
+        {
+          "m": "Cab / Auto",
+          "t": "30 to 50 min",
+          "d": "Direct drive via New Alipore, Chetla, and Harish Mukherjee Road into Chowringhee."
+        }
+      ]
+    },
+    "bhawanipur": {
+      "name": "Bhawanipur",
+      "q": "Bhawanipur, Kolkata",
+      "dist": "approx 1.5 km",
+      "modes": [
+        {
+          "m": "Metro (1 Stop)",
+          "t": "5 to 8 min",
+          "d": "Board the Blue Line at Netaji Bhavan Metro Station and ride 1 stop north to Rabindra Sadan (Exit 1). 2 min walk to 60B Chowringhee Road near Exide More."
+        },
+        {
+          "m": "Auto / Cab",
+          "t": "5 to 10 min",
+          "d": "Direct straight drive north along Ashutosh Mukherjee Road directly to Exide More crossing and Rabindra Sadan."
+        },
+        {
+          "m": "Bus / Walk",
+          "t": "10 to 15 min",
+          "d": "Take any northbound bus along Ashutosh Mukherjee Road towards Exide / Rabindra Sadan, or enjoy a short 10 minute walk."
+        }
+      ]
+    },
+    "esplanade": {
+      "name": "Esplanade",
+      "q": "Esplanade, Kolkata",
+      "dist": "approx 2.5 km",
+      "modes": [
+        {
+          "m": "Metro (Direct)",
+          "t": "6 to 10 min",
+          "d": "Board the Blue Line (Kavi Subhash bound) at Esplanade Metro Station. Ride 3 stops south (via Park Street & Maidan) directly to Rabindra Sadan (Exit 1). 2 min walk to 60B Chowringhee Road near Exide More."
+        },
+        {
+          "m": "Bus (Direct)",
+          "t": "10 to 15 min",
+          "d": "Board any southbound bus from Esplanade Bus Terminus towards Exide / Rabindra Sadan (e.g., 12C, 24A, 47, 47/1, 218) and alight right at Exide More stop."
+        },
+        {
+          "m": "Cab / Taxi",
+          "t": "8 to 15 min",
+          "d": "Direct straight drive south along Jawaharlal Nehru Road / Chowringhee Road past Park Street straight to Exide More crossing."
+        }
+      ]
+    }
+  }
+}

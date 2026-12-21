@@ -512,26 +512,29 @@
 								All Reviews ({{ $googleReviews->total }})
 							</span>
 							<span class="g-chip" data-filter="5star">
-								<i class="fas fa-star text-warning"></i> 5 Stars Only
-							</span>
-							<span class="g-chip" data-filter="rating" data-rating-val="4">
-								<i class="fas fa-star text-warning"></i> 4 Stars
-							</span>
-							<span class="g-chip" data-filter="photos">
-								<i class="fas fa-camera text-primary"></i> With Photos
-							</span>
-							<span class="g-chip" data-filter="course" data-keyword="cia">
-								CIA Accounts
-							</span>
-							<span class="g-chip" data-filter="course" data-keyword="sap">
-								SAP FICO
-							</span>
-							<span class="g-chip" data-filter="course" data-keyword="gst">
-								GST & Tax
-							</span>
-							<span class="g-chip" data-filter="course" data-keyword="tally">
-								TallyPrime
-							</span>
+                                <i class="fas fa-star text-warning"></i> 5 Stars Only
+                            </span>
+                            <span class="g-chip" data-filter="rating" data-rating-val="4">
+                                <i class="fas fa-star text-warning"></i> 4 Stars
+                            </span>
+                            <span class="g-chip" data-filter="photos">
+                                <i class="fas fa-camera text-primary"></i> With Photos
+                            </span>
+                            <span class="g-chip" data-filter="course" data-keyword="digital marketing">
+                                Digital Marketing
+                            </span>
+                            <span class="g-chip" data-filter="course" data-keyword="seo">
+                                SEO
+                            </span>
+                            <span class="g-chip" data-filter="course" data-keyword="social media">
+                                Social Media
+                            </span>
+                            <span class="g-chip" data-filter="course" data-keyword="google ads">
+                                Google Ads
+                            </span>
+                            <span class="g-chip" data-filter="course" data-keyword="performance marketing">
+                                Performance Marketing
+                            </span>
 						</div>
 					</div>
 

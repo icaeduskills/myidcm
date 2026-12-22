@@ -1,6 +1,6 @@
 @extends('layouts.main')
 @section('content')
-<section class="main-slider-two" id="home">
+<section class="main-slider-two" id="home000">
     <div class="active">
         <div class="main-slider-two__item">
             <div class="main-slider-two__bg" style="background-image: url({{ url('/assets/frontend/images/shapes/main-slider-bg-2-1.png') }});"></div><!-- /.main-slider-two__bg -->

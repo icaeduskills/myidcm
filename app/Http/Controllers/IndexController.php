@@ -136,12 +136,13 @@ class IndexController extends Controller
             $updateData['otp_status'] = "1";
             
             if($lead['store_area'] == '1') {
-                $meritto = $this->b2cLeadCaptureLeadToMeritto($lead);
-                $updateData['crm_status'] = ($meritto['status'] == "true") ? '1' : '0';
-                $updateData['crm_response'] = $meritto;
                 $agnyx = $this->b2cLeadCaptureLeadToAgnyx($lead);
                 $updateData['agnyx_status'] = ($agnyx['code'] == 200) ? '1' : '0';
                 $updateData['agnyx_response'] = $agnyx;
+
+                $meritto = $this->b2cLeadCaptureLeadToMeritto($lead);
+                $updateData['crm_status'] = ($meritto['status'] == "true") ? '1' : '0';
+                $updateData['crm_response'] = $meritto;
             }
             $thankYou = $this->thankyouNotication($lead);
             $updateData['message_status'] = ($thankYou['statusCode'] == "200") ? '1' : '0';
